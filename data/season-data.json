@@ -2008,7 +2008,7 @@
           "id": "qmbkd26tmx4kraq6",
           "home": "Browns",
           "away": "Bengals",
-          "spread": 7,
+          "spread": 6.5,
           "result": null
         },
         {
@@ -2029,7 +2029,7 @@
           "id": "hbnp8zk5mx4kraq6",
           "home": "Giants",
           "away": "49ers",
-          "spread": 6,
+          "spread": 6.5,
           "result": null
         },
         {
@@ -2043,7 +2043,7 @@
           "id": "54488ie1mx4kraq6",
           "home": "Broncos",
           "away": "Dolphins",
-          "spread": -14.5,
+          "spread": -16.5,
           "result": null
         },
         {
