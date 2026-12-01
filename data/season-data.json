@@ -2453,6 +2453,21 @@
           }
         ]
       }
+    },
+    "13": {
+      "4rpxddlymu0lqnlj": {
+        "levelAtPick": 3,
+        "atsPicks": [
+          {
+            "gameId": "19enst3omx4kraq6",
+            "side": "away"
+          },
+          {
+            "gameId": "qnuzhmgemx4kraq6",
+            "side": "home"
+          }
+        ]
+      }
     }
   },
   "commentary": true
