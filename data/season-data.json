@@ -1988,7 +1988,10 @@
           "home": "Rams",
           "away": "Chiefs",
           "spread": 1.5,
-          "result": null,
+          "result": {
+            "home": 10,
+            "away": 17
+          },
           "spreadLocked": true
         },
         {
@@ -1996,7 +1999,10 @@
           "home": "Falcons",
           "away": "Lions",
           "spread": 5.5,
-          "result": null,
+          "result": {
+            "home": 12,
+            "away": 20
+          },
           "spreadLocked": true
         },
         {
@@ -2004,7 +2010,10 @@
           "home": "Bears",
           "away": "Jaguars",
           "spread": -3,
-          "result": null,
+          "result": {
+            "home": 27,
+            "away": 9
+          },
           "spreadLocked": true
         },
         {
@@ -2012,7 +2021,10 @@
           "home": "Browns",
           "away": "Bengals",
           "spread": 7,
-          "result": null,
+          "result": {
+            "home": 27,
+            "away": 10
+          },
           "spreadLocked": true
         },
         {
@@ -2020,7 +2032,10 @@
           "home": "Titans",
           "away": "Commanders",
           "spread": 3.5,
-          "result": null,
+          "result": {
+            "home": 27,
+            "away": 20
+          },
           "spreadLocked": true
         },
         {
@@ -2028,7 +2043,10 @@
           "home": "Saints",
           "away": "Packers",
           "spread": 5.5,
-          "result": null,
+          "result": {
+            "home": 20,
+            "away": 33
+          },
           "spreadLocked": true
         },
         {
@@ -2036,7 +2054,10 @@
           "home": "Giants",
           "away": "49ers",
           "spread": 6.5,
-          "result": null,
+          "result": {
+            "home": 23,
+            "away": 33
+          },
           "spreadLocked": true
         },
         {
@@ -2044,7 +2065,10 @@
           "home": "Buccaneers",
           "away": "Chargers",
           "spread": -6,
-          "result": null,
+          "result": {
+            "home": 20,
+            "away": 12
+          },
           "spreadLocked": true
         },
         {
@@ -2052,7 +2076,10 @@
           "home": "Broncos",
           "away": "Dolphins",
           "spread": -16.5,
-          "result": null,
+          "result": {
+            "home": 41,
+            "away": 10
+          },
           "spreadLocked": true
         },
         {
@@ -2060,7 +2087,10 @@
           "home": "Cardinals",
           "away": "Eagles",
           "spread": 4.5,
-          "result": null,
+          "result": {
+            "home": 39,
+            "away": 38
+          },
           "spreadLocked": true
         },
         {
@@ -2068,7 +2098,10 @@
           "home": "Vikings",
           "away": "Panthers",
           "spread": -7,
-          "result": null,
+          "result": {
+            "home": 30,
+            "away": 17
+          },
           "spreadLocked": true
         },
         {
@@ -2076,7 +2109,10 @@
           "home": "Patriots",
           "away": "Bills",
           "spread": 8.5,
-          "result": null,
+          "result": {
+            "home": 26,
+            "away": 24
+          },
           "spreadLocked": true
         },
         {
@@ -2084,7 +2120,10 @@
           "home": "Steelers",
           "away": "Texans",
           "spread": 2.5,
-          "result": null,
+          "result": {
+            "home": 13,
+            "away": 10
+          },
           "spreadLocked": true
         },
         {
@@ -2092,7 +2131,10 @@
           "home": "Seahawks",
           "away": "Cowboys",
           "spread": -6.5,
-          "result": null,
+          "result": {
+            "home": 36,
+            "away": 10
+          },
           "spreadLocked": true
         }
       ],
