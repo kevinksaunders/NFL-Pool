@@ -2149,35 +2149,35 @@
           "id": "9x3ca5rwmxekwsmw",
           "home": "Patriots",
           "away": "Vikings",
-          "spread": 5.5,
+          "spread": 4.5,
           "result": null
         },
         {
           "id": "hjjtm6mumxekwsmw",
           "home": "Bengals",
           "away": "Chiefs",
-          "spread": 3,
+          "spread": 2.5,
           "result": null
         },
         {
           "id": "ms6b450cmxekwsmx",
           "home": "Browns",
           "away": "Falcons",
-          "spread": -4.5,
+          "spread": -3.5,
           "result": null
         },
         {
           "id": "g8rm62glmxekwsmx",
           "home": "Lions",
           "away": "Titans",
-          "spread": -8.5,
+          "spread": -9.5,
           "result": null
         },
         {
           "id": "ils5tm7ymxekwsmx",
           "home": "Dolphins",
           "away": "Bears",
-          "spread": 16.5,
+          "spread": 15.5,
           "result": null
         },
         {
@@ -2191,14 +2191,14 @@
           "id": "delzcyfxmxekwsmx",
           "home": "Eagles",
           "away": "Colts",
-          "spread": -3,
+          "spread": -2.5,
           "result": null
         },
         {
           "id": "j3if5trlmxekwsmx",
           "home": "Commanders",
           "away": "Texans",
-          "spread": 2.5,
+          "spread": 3,
           "result": null
         },
         {
@@ -2219,7 +2219,7 @@
           "id": "fi9mcagtmxekwsmx",
           "home": "Raiders",
           "away": "Chargers",
-          "spread": -3.5,
+          "spread": -3,
           "result": null
         },
         {
@@ -2233,7 +2233,7 @@
           "id": "w799gw3umxekwsmx",
           "home": "Seahawks",
           "away": "Giants",
-          "spread": -6.5,
+          "spread": -7,
           "result": null
         },
         {
