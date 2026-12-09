@@ -2663,6 +2663,25 @@
           }
         ]
       }
+    },
+    "14": {
+      "4rpxddlymu0lqnlj": {
+        "levelAtPick": 4,
+        "atsPicks": [
+          {
+            "gameId": "9x3ca5rwmxekwsmw",
+            "side": "away"
+          },
+          {
+            "gameId": "hjjtm6mumxekwsmw",
+            "side": "away"
+          },
+          {
+            "gameId": "1drsbbfemxekwsmx",
+            "side": "away"
+          }
+        ]
+      }
     }
   },
   "commentary": true
