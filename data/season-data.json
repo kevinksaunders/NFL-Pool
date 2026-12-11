@@ -2713,6 +2713,19 @@
             "side": "away"
           }
         ]
+      },
+      "dv9foma8mu0lqi05": {
+        "levelAtPick": 3,
+        "atsPicks": [
+          {
+            "gameId": "1drsbbfemxekwsmx",
+            "side": "away"
+          },
+          {
+            "gameId": "gotuu37umxekwsmx",
+            "side": "home"
+          }
+        ]
       }
     }
   },
