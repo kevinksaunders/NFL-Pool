@@ -2150,7 +2150,10 @@
           "home": "Patriots",
           "away": "Vikings",
           "spread": 4.5,
-          "result": null,
+          "result": {
+            "home": 9,
+            "away": 10
+          },
           "spreadLocked": true
         },
         {
@@ -2158,7 +2161,10 @@
           "home": "Bengals",
           "away": "Chiefs",
           "spread": 2.5,
-          "result": null,
+          "result": {
+            "home": 30,
+            "away": 20
+          },
           "spreadLocked": true
         },
         {
@@ -2166,7 +2172,10 @@
           "home": "Browns",
           "away": "Falcons",
           "spread": -3,
-          "result": null,
+          "result": {
+            "home": 27,
+            "away": 13
+          },
           "spreadLocked": true
         },
         {
@@ -2174,7 +2183,10 @@
           "home": "Lions",
           "away": "Titans",
           "spread": -9.5,
-          "result": null,
+          "result": {
+            "home": 31,
+            "away": 24
+          },
           "spreadLocked": true
         },
         {
@@ -2182,7 +2194,10 @@
           "home": "Dolphins",
           "away": "Bears",
           "spread": 15.5,
-          "result": null,
+          "result": {
+            "home": 23,
+            "away": 29
+          },
           "spreadLocked": true
         },
         {
@@ -2190,7 +2205,10 @@
           "home": "Jets",
           "away": "Broncos",
           "spread": 3,
-          "result": null,
+          "result": {
+            "home": 22,
+            "away": 24
+          },
           "spreadLocked": true
         },
         {
@@ -2198,7 +2216,10 @@
           "home": "Eagles",
           "away": "Colts",
           "spread": -3,
-          "result": null,
+          "result": {
+            "home": 0,
+            "away": 27
+          },
           "spreadLocked": true
         },
         {
@@ -2206,7 +2227,10 @@
           "home": "Commanders",
           "away": "Texans",
           "spread": 3,
-          "result": null,
+          "result": {
+            "home": 22,
+            "away": 19
+          },
           "spreadLocked": true
         },
         {
@@ -2214,7 +2238,10 @@
           "home": "Panthers",
           "away": "Saints",
           "spread": -5.5,
-          "result": null,
+          "result": {
+            "home": 52,
+            "away": 35
+          },
           "spreadLocked": true
         },
         {
@@ -2222,7 +2249,10 @@
           "home": "Ravens",
           "away": "Buccaneers",
           "spread": -2.5,
-          "result": null,
+          "result": {
+            "home": 32,
+            "away": 33
+          },
           "spreadLocked": true
         },
         {
@@ -2230,7 +2260,10 @@
           "home": "Raiders",
           "away": "Chargers",
           "spread": -3,
-          "result": null,
+          "result": {
+            "home": 18,
+            "away": 41
+          },
           "spreadLocked": true
         },
         {
@@ -2238,7 +2271,10 @@
           "home": "49ers",
           "away": "Rams",
           "spread": -5.5,
-          "result": null,
+          "result": {
+            "home": 27,
+            "away": 12
+          },
           "spreadLocked": true
         },
         {
@@ -2246,7 +2282,10 @@
           "home": "Seahawks",
           "away": "Giants",
           "spread": -7.5,
-          "result": null,
+          "result": {
+            "home": 38,
+            "away": 10
+          },
           "spreadLocked": true
         },
         {
@@ -2254,7 +2293,10 @@
           "home": "Packers",
           "away": "Bills",
           "spread": 2.5,
-          "result": null,
+          "result": {
+            "home": 37,
+            "away": 40
+          },
           "spreadLocked": true
         },
         {
@@ -2262,7 +2304,10 @@
           "home": "Jaguars",
           "away": "Steelers",
           "spread": -6.5,
-          "result": null,
+          "result": {
+            "home": 27,
+            "away": 9
+          },
           "spreadLocked": true
         }
       ],
