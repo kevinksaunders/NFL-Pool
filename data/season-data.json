@@ -2322,7 +2322,7 @@
           "id": "6400o48amxo7pwlp",
           "home": "Chargers",
           "away": "49ers",
-          "spread": 11.5,
+          "spread": 10.5,
           "result": null
         },
         {
@@ -2336,7 +2336,7 @@
           "id": "nzics201mxo7pwlp",
           "home": "Bills",
           "away": "Bears",
-          "spread": -2.5,
+          "spread": -3,
           "result": null
         },
         {
@@ -2357,7 +2357,7 @@
           "id": "kxsp93nemxo7pwlp",
           "home": "Giants",
           "away": "Browns",
-          "spread": -2.5,
+          "spread": -3,
           "result": null
         },
         {
@@ -2392,14 +2392,14 @@
           "id": "c691zluimxo7pwlq",
           "home": "Texans",
           "away": "Jaguars",
-          "spread": 2.5,
+          "spread": -3.5,
           "result": null
         },
         {
           "id": "7j72mmtvmxo7pwlq",
           "home": "Cardinals",
           "away": "Jets",
-          "spread": 3.5,
+          "spread": 4.5,
           "result": null
         },
         {
@@ -2420,7 +2420,7 @@
           "id": "a15p9o47mxo7pwlq",
           "home": "Vikings",
           "away": "Lions",
-          "spread": -3.5,
+          "spread": -4.5,
           "result": null
         },
         {
@@ -2907,23 +2907,6 @@
           },
           {
             "gameId": "c691zluimxo7pwlq",
-            "side": "away"
-          }
-        ]
-      },
-      "dv9foma8mu0lqi05": {
-        "levelAtPick": 4,
-        "atsPicks": [
-          {
-            "gameId": "suujpovgmxo7pwlq",
-            "side": "home"
-          },
-          {
-            "gameId": "7j72mmtvmxo7pwlq",
-            "side": "away"
-          },
-          {
-            "gameId": "a15p9o47mxo7pwlq",
             "side": "away"
           }
         ]
