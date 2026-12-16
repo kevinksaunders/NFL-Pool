@@ -2910,6 +2910,23 @@
             "side": "away"
           }
         ]
+      },
+      "8l97tf0gmu0lqrx3": {
+        "levelAtPick": 4,
+        "atsPicks": [
+          {
+            "gameId": "nzics201mxo7pwlp",
+            "side": "home"
+          },
+          {
+            "gameId": "suujpovgmxo7pwlq",
+            "side": "home"
+          },
+          {
+            "gameId": "5qi9zehmmxo7pwlq",
+            "side": "home"
+          }
+        ]
       }
     }
   },
