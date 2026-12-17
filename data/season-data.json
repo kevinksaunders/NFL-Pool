@@ -2350,7 +2350,7 @@
           "id": "5xpoff8lmxo7pwlp",
           "home": "Titans",
           "away": "Colts",
-          "spread": -1.5,
+          "spread": 1.5,
           "result": null
         },
         {
@@ -2392,7 +2392,7 @@
           "id": "c691zluimxo7pwlq",
           "home": "Texans",
           "away": "Jaguars",
-          "spread": -3.5,
+          "spread": -3,
           "result": null
         },
         {
@@ -2406,7 +2406,7 @@
           "id": "f1tp473nmxo7pwlq",
           "home": "Raiders",
           "away": "Broncos",
-          "spread": 6.5,
+          "spread": 7,
           "result": null
         },
         {
