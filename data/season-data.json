@@ -2915,16 +2915,16 @@
         "levelAtPick": 4,
         "atsPicks": [
           {
-            "gameId": "nzics201mxo7pwlp",
-            "side": "home"
-          },
-          {
             "gameId": "5qi9zehmmxo7pwlq",
             "side": "away"
           },
           {
             "gameId": "a15p9o47mxo7pwlq",
             "side": "home"
+          },
+          {
+            "gameId": "dawirw1wmxo7pwlq",
+            "side": "away"
           }
         ]
       }
