@@ -2919,12 +2919,12 @@
             "side": "home"
           },
           {
-            "gameId": "suujpovgmxo7pwlq",
-            "side": "home"
-          },
-          {
             "gameId": "5qi9zehmmxo7pwlq",
             "side": "away"
+          },
+          {
+            "gameId": "a15p9o47mxo7pwlq",
+            "side": "home"
           }
         ]
       }
