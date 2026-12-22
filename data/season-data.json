@@ -3129,6 +3129,25 @@
           }
         ]
       }
+    },
+    "16": {
+      "4rpxddlymu0lqnlj": {
+        "levelAtPick": 4,
+        "atsPicks": [
+          {
+            "gameId": "xop7niy9mxz3bhd5",
+            "side": "home"
+          },
+          {
+            "gameId": "shm0m8obmxz3bhd5",
+            "side": "away"
+          },
+          {
+            "gameId": "rzhb1zlvmxz3bhd5",
+            "side": "away"
+          }
+        ]
+      }
     }
   },
   "commentary": true
