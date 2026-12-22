@@ -2498,6 +2498,13 @@
       "finalized": true,
       "locked": false,
       "spreadsLocked": true
+    },
+    {
+      "num": 16,
+      "games": [],
+      "finalized": false,
+      "locked": false,
+      "spreadsLocked": false
     }
   ],
   "picks": {
