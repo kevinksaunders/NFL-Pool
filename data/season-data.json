@@ -2495,7 +2495,7 @@
           "spreadLocked": true
         }
       ],
-      "finalized": true,
+      "finalized": false,
       "locked": false,
       "spreadsLocked": true
     }
