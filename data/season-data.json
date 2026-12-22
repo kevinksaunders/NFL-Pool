@@ -2501,7 +2501,120 @@
     },
     {
       "num": 16,
-      "games": [],
+      "games": [
+        {
+          "id": "mtmf7v7bmxydoggx",
+          "home": "Eagles",
+          "away": "Texans",
+          "spread": 7,
+          "result": null
+        },
+        {
+          "id": "z5yuo0aumxydoggx",
+          "home": "Bears",
+          "away": "Packers",
+          "spread": -3.5,
+          "result": null
+        },
+        {
+          "id": "88ie373zmxydoggx",
+          "home": "Broncos",
+          "away": "Bills",
+          "spread": 3,
+          "result": null
+        },
+        {
+          "id": "xqs3qybsmxydoggx",
+          "home": "Seahawks",
+          "away": "Rams",
+          "spread": -3.5,
+          "result": null
+        },
+        {
+          "id": "hdk50rktmxydoggx",
+          "home": "Colts",
+          "away": "Bengals",
+          "spread": 7,
+          "result": null
+        },
+        {
+          "id": "7fs62h7vmxydoggx",
+          "home": "Vikings",
+          "away": "Commanders",
+          "spread": -7,
+          "result": null
+        },
+        {
+          "id": "kp3gqaswmxydoggx",
+          "home": "Falcons",
+          "away": "Buccaneers",
+          "spread": 3,
+          "result": null
+        },
+        {
+          "id": "l5oql2jnmxydoggx",
+          "home": "Dolphins",
+          "away": "Chargers",
+          "spread": 4.5,
+          "result": null
+        },
+        {
+          "id": "zs0ubrk4mxydoggx",
+          "home": "Saints",
+          "away": "Cardinals",
+          "spread": -6.5,
+          "result": null
+        },
+        {
+          "id": "dcfdlwximxydoggx",
+          "home": "Jets",
+          "away": "Patriots",
+          "spread": -1.5,
+          "result": null
+        },
+        {
+          "id": "g1wzix4omxydoggx",
+          "home": "Steelers",
+          "away": "Panthers",
+          "spread": 3,
+          "result": null
+        },
+        {
+          "id": "wt176om9mxydoggx",
+          "home": "Ravens",
+          "away": "Browns",
+          "spread": -3,
+          "result": null
+        },
+        {
+          "id": "d00odkkzmxydoggx",
+          "home": "Raiders",
+          "away": "Titans",
+          "spread": -3,
+          "result": null
+        },
+        {
+          "id": "n9jk1173mxydoggx",
+          "home": "Chiefs",
+          "away": "49ers",
+          "spread": 3,
+          "result": null
+        },
+        {
+          "id": "0vum651ymxydoggx",
+          "home": "Cowboys",
+          "away": "Jaguars",
+          "spread": 3.5,
+          "result": null
+        },
+        {
+          "id": "l2oar2htmxydoggx",
+          "home": "Lions",
+          "away": "Giants",
+          "spread": -6,
+          "result": null
+        }
+      ],
       "finalized": false,
       "locked": false,
       "spreadsLocked": false
