@@ -2569,7 +2569,7 @@
           "id": "shm0m8obmxz3bhd5",
           "home": "Jets",
           "away": "Patriots",
-          "spread": -2.5,
+          "spread": -1.5,
           "result": null
         },
         {
@@ -2590,7 +2590,7 @@
           "id": "553cw7z5mxz3bhd5",
           "home": "Raiders",
           "away": "Titans",
-          "spread": -2.5,
+          "spread": -3,
           "result": null
         },
         {
@@ -2611,7 +2611,7 @@
           "id": "qnledt00mxz3bhd5",
           "home": "Lions",
           "away": "Giants",
-          "spread": -5.5,
+          "spread": -6,
           "result": null
         }
       ],
