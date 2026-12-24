@@ -3180,6 +3180,23 @@
             "side": "home"
           }
         ]
+      },
+      "8l97tf0gmu0lqrx3": {
+        "levelAtPick": 4,
+        "atsPicks": [
+          {
+            "gameId": "zrdjlezfmxz3bhd5",
+            "side": "away"
+          },
+          {
+            "gameId": "xop7niy9mxz3bhd5",
+            "side": "home"
+          },
+          {
+            "gameId": "hhogopdlmxz3bhd5",
+            "side": "away"
+          }
+        ]
       }
     }
   },
