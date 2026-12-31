@@ -1131,6 +1131,18 @@ function hashStr(str){
   return h >>> 0;
 }
 function chooseLine(options, seed){ return options[hashStr(seed) % options.length]; }
+// Like chooseLine, but never hands out the same line twice in a week. Starts at the seeded spot and walks
+// forward; if every line in the first list is taken, moves on to the next list. Returns '' if all are used.
+function freshLine(lists, seed, used){
+  for (const options of lists){
+    const start = hashStr(seed) % options.length;
+    for (let i = 0; i < options.length; i++){
+      const t = options[(start + i) % options.length];
+      if (!used.has(t)){ used.add(t); return t; }
+    }
+  }
+  return '';
+}
 function fillLine(t, v){ return t.replace(/\{(\w+)\}/g, (_, k) => (v[k] === undefined ? '' : v[k])); }
 function fmtMargin(n){ const a = Math.abs(n); return Number.isInteger(a) ? String(a) : a.toFixed(1); }
 function commentaryOn(){ return DATA.commentary !== false; }
@@ -1327,6 +1339,7 @@ function weekCommentary(weekNum){
   const tag = r => r === 'win' ? 'W' : (r === 'tie' ? 'push' : 'L');
 
   const lines = [];
+  const used = new Set();   // templates already used in this week's recap
   snap.forEach(s => {
     const e = s.entry, name = s.p.name, lv = e.levelAtPick;
     const bd = e.missed ? [] : pickBreakdown(week, (DATA.picks[weekNum] || {})[s.p.id]);
@@ -1350,10 +1363,20 @@ function weekCommentary(weekNum){
     } else if (e.result === 'tie') cat = lv === 2 ? 'l2Tie' : 'tie';
     else cat = s.level < lv ? 'upWin' : (lv === 2 ? 'l2Win' : 'holdWin');
 
-    let text = fillLine(chooseLine(ROAST[cat], weekNum + ':' + s.p.id + ':' + cat), v);
+    // blowouts and hooks can borrow from the ordinary loss lines if their own run out
+    const lists = [ROAST[cat]];
+    if (cat === 'blowout' || cat === 'hook') lists.push(ROAST[lv === 2 ? 'l2Loss' : (lv === 3 ? 'l3Loss' : 'l4Loss')]);
+    const main = freshLine(lists, weekNum + ':' + s.p.id + ':' + cat, used) || chooseLine(ROAST[cat], weekNum + ':' + s.p.id + ':' + cat);
+    let text = fillLine(main, v);
     const ls = trailing(s.upto, 'loss'), ws = trailing(s.upto, 'win');
-    if (e.result === 'loss' && ls >= 3) text += ' ' + fillLine(chooseLine(ROAST.lossStreak, weekNum + ':' + s.p.id + ':ls'), { n: ls, name });
-    if (e.result === 'win' && ws >= 3) text += ' ' + fillLine(chooseLine(ROAST.winStreak, weekNum + ':' + s.p.id + ':ws'), { n: ws, name });
+    if (e.result === 'loss' && ls >= 3){
+      const extra = freshLine([ROAST.lossStreak], weekNum + ':' + s.p.id + ':ls', used);
+      if (extra) text += ' ' + fillLine(extra, { n: ls, name });
+    }
+    if (e.result === 'win' && ws >= 3){
+      const extra = freshLine([ROAST.winStreak], weekNum + ':' + s.p.id + ':ws', used);
+      if (extra) text += ' ' + fillLine(extra, { n: ws, name });
+    }
     lines.push(text);
   });
 
