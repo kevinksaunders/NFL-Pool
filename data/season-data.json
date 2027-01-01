@@ -3389,16 +3389,16 @@
         "levelAtPick": 4,
         "atsPicks": [
           {
-            "gameId": "835pwo7xmy8p43mn",
-            "side": "away"
-          },
-          {
             "gameId": "mkolvfenmy8p43mn",
             "side": "away"
           },
           {
             "gameId": "4rufrq8imy8p43mn",
             "side": "away"
+          },
+          {
+            "gameId": "1if9c2msmy8p43mn",
+            "side": "home"
           }
         ]
       }
